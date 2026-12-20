@@ -10,6 +10,14 @@ A modern, responsive UI project built using React and CSS. This project focuses 
 - Tailwind CSS
 - Vite
 
+## 📸 Screenshots
+
+### Homepage
+![Homepage](public/Screenshot%202026-12-20%20204940.png)
+
+### Second Section
+![Second Section](public/Screenshot%202026-12-20%20204959.png)
+
 ## ✨ Features
 
 - Component-based architecture
